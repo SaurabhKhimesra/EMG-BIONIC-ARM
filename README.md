@@ -73,19 +73,14 @@ Expand range gradually to avoid damaging tendons or servos.
 
 Always test at low power first.
 
-📷 Media
-Add your build photos and demo video here:
 
-/media/photos/ → Assembly and wiring pictures
-
-/media/demo.mp4 → Short clip showing EMG control of Youbionic arm
 
 📖 Attribution
 Hardware Design → Youbionic (MIT License)
 
 EMG Firmware Inspiration → Based on open-source EMG-controlled robotic arm projects
 
-Modifications, integration, and documentation © Your Name, 2025
+Modifications, integration, and documentation © Saurabh Khimesra, 2023
 
 📜 License
 This project is released under the MIT License.
@@ -97,8 +92,6 @@ Edit
 
 ---
 
-👉 This README is **complete and copy-paste ready**. Once you add your **photos, wiring diagram, and demo video**, your repo will look professional and showcase your work clearly.  
 
-Do you want me to also prepare a **LinkedIn-style project description** (2–3 short paragraphs + hashtags) so you can share this repo when it’s ready?
 
 
