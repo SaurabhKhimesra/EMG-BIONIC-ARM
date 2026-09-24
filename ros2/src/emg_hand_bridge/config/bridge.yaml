@@ -1,0 +1,10 @@
+emg_hand_bridge:
+  ros__parameters:
+    # Serial port the Nucleo enumerates as. On Linux this is usually
+    # /dev/ttyACM0; check with `ls /dev/ttyACM*` after plugging it in.
+    port: /dev/ttyACM0
+    baud: 115200
+    frame_id: hand_base
+    poll_period: 0.02
+    # Set to a file of captured "adc_res=" lines to run without the board.
+    replay_file: ""
