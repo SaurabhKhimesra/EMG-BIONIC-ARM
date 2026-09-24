@@ -1,0 +1,24 @@
+# STM32CubeIDE build output
+Debug/
+Release/
+*.o
+*.d
+*.su
+*.cyclo
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+
+# macOS
+.DS_Store
+__MACOSX/
+._*
+
+# Python / colcon
+__pycache__/
+*.py[cod]
+build/
+install/
+log/
